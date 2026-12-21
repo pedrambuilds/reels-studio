@@ -11,7 +11,7 @@ A free studio for animated reels on your own computer. Open this folder in
 | **Edge TTS** | the narration, if you'd rather not record your own voice |
 
 Nothing here costs money. Antigravity has a free plan, and the four tools are
-free and open source. Your videos never leave your computer.
+free and open source. The cuts, the captions and the render all run on your computer.
 
 ## The setup, in four steps
 

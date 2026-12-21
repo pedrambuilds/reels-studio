@@ -1,0 +1,10 @@
+.DS_Store
+# your footage and renders stay on your computer
+raw videos/*
+!raw videos/.gitkeep
+style reference/*
+!style reference/.gitkeep
+export/*
+!export/.gitkeep
+work/
+__pycache__/
